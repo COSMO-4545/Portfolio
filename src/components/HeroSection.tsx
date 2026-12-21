@@ -81,6 +81,8 @@ export function HeroSection() {
 
             <a
               href={PROFILE.socials.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-1 font-medium text-[#09090B] underline decoration-zinc-300 underline-offset-4 transition-colors hover:decoration-[#09090B] dark:text-[#FAFAFA] dark:decoration-zinc-700 dark:hover:decoration-[#FAFAFA]"
             >
               <span>LinkedIn</span>

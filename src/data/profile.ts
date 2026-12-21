@@ -18,11 +18,12 @@ export const PROFILE = {
   statusPill: "B.Tech CSE '28 · BIT Mesra",
   bio: "Second-year Computer Science student building backend systems in Java, practicing Data Structures & Algorithms, and automating workflows with self-hosted n8n.",
   email:
-    process.env.NEXT_PUBLIC_CONTACT_EMAIL || "lakshya.netam@example.com",
+    process.env.NEXT_PUBLIC_CONTACT_EMAIL || "lakshyanetam83@gmail.com",
   socials: {
     github: "https://github.com/COSMO-4545",
     leetcode: "https://leetcode.com",
-    linkedin: "#",
+    linkedin:
+      "https://www.linkedin.com/in/lakshya-netam-602008457?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     gfg: "https://www.geeksforgeeks.org",
   },
 } as const;

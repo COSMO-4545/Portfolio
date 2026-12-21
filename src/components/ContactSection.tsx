@@ -172,12 +172,19 @@ export function ContactSection() {
                   ) : (
                     <>
                       <Copy className="h-3.5 w-3.5 text-zinc-400" />
-                      <span className="truncate max-w-[210px]">
+                      <span className="truncate max-w-[230px]">
                         {PROFILE.email}
                       </span>
                     </>
                   )}
                 </button>
+                <a
+                  href={`mailto:${PROFILE.email}`}
+                  className="inline-flex items-center gap-1 rounded-full border border-zinc-200 bg-white px-3 py-1.5 font-mono text-xs text-zinc-600 transition-colors hover:border-zinc-400 hover:text-[#09090B] dark:border-zinc-800/80 dark:bg-[#111114] dark:text-zinc-400 dark:hover:border-zinc-600 dark:hover:text-[#FAFAFA]"
+                >
+                  <span>Email</span>
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
               </div>
 
               <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-zinc-600 dark:text-[#A1A1AA]">
@@ -201,6 +208,8 @@ export function ContactSection() {
                 </a>
                 <a
                   href={PROFILE.socials.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 transition-colors hover:text-[#09090B] dark:hover:text-[#FAFAFA]"
                 >
                   <span>LinkedIn</span>

@@ -55,13 +55,10 @@ export async function POST(request: Request) {
   }
 
   const apiKey = process.env.RESEND_API_KEY?.trim();
-  const contactEmail = process.env.CONTACT_EMAIL?.trim();
+  const contactEmail =
+    process.env.CONTACT_EMAIL?.trim() || "lakshyanetam83@gmail.com";
 
-  if (
-    !apiKey ||
-    apiKey === "re_your_resend_api_key_here" ||
-    !contactEmail
-  ) {
+  if (!apiKey || apiKey === "re_your_resend_api_key_here") {
     return NextResponse.json(
       {
         error:
