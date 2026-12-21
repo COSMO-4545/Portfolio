@@ -1,0 +1,42 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1350 >>
+stream
+BT
+/F1 20 Tf 50 750 Td (Lakshya Netam) Tj
+/F1 11 Tf 0 -22 Td (Computer Science Undergraduate | B.Tech CSE 28 - BIT Mesra) Tj
+/F1 10 Tf 0 -22 Td (GitHub: https://github.com/COSMO-4545 | LeetCode: https://leetcode.com) Tj
+/F1 11 Tf 0 -30 Td (Summary) Tj
+/F1 10 Tf 0 -16 Td (Second-year Computer Science student building backend systems in Java,) Tj
+0 -14 Td (practicing Data Structures & Algorithms, and automating workflows with self-hosted n8n.) Tj
+/F1 11 Tf 0 -26 Td (Technical Skills) Tj
+/F1 10 Tf 0 -16 Td (Languages: Java, Python, C, SQL) Tj
+0 -14 Td (Backend & DevOps: Spring Boot, REST APIs, Docker, Git & GitHub) Tj
+0 -14 Td (Data & AI Automation: Pandas, NumPy, Self-Hosted n8n, AI Workflow Integration) Tj
+/F1 11 Tf 0 -26 Td (Projects) Tj
+/F1 10 Tf 0 -16 Td (1. Java Expense & Budget Tracker) Tj
+0 -14 Td (   Java 17 CLI & built-in HTTP server (INR/Rs.) with HashMap categorization,) Tj
+0 -14 Td (   PriorityQueue top-expense tracking, and file persistence.) Tj
+0 -14 Td (   https://github.com/COSMO-4545/Java-Expense-Tracker) Tj
+/F1 10 Tf 0 -20 Td (2. Self-Hosted n8n AI Automation Hub) Tj
+0 -14 Td (   Automated multi-step AI and API workflows deployed locally with Docker and n8n.) Tj
+0 -14 Td (   https://github.com/COSMO-4545) Tj
+/F1 9 Tf 0 -36 Td (Note: Placeholder resume PDF - replace public/resume.pdf with your final resume.) Tj
+ET
+endstream
+endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001643 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1713
+%%EOF
