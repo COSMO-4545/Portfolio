@@ -179,10 +179,12 @@ export function ContactSection() {
                   )}
                 </button>
                 <a
-                  href={`mailto:${PROFILE.email}`}
+                  href={`https://mail.google.com/mail/?view=cm&to=${PROFILE.email}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 rounded-full border border-zinc-200 bg-white px-3 py-1.5 font-mono text-xs text-zinc-600 transition-colors hover:border-zinc-400 hover:text-[#09090B] dark:border-zinc-800/80 dark:bg-[#111114] dark:text-zinc-400 dark:hover:border-zinc-600 dark:hover:text-[#FAFAFA]"
                 >
-                  <span>Email</span>
+                  <span>Gmail</span>
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
               </div>

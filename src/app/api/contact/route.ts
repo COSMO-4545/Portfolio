@@ -75,7 +75,7 @@ export async function POST(request: Request) {
   try {
     const resend = new Resend(apiKey);
     const { data, error } = await resend.emails.send({
-      from: "Portfolio Contact <onboarding@resend.dev>",
+      from: "onboarding@resend.dev",
       to: [contactEmail],
       replyTo: email,
       subject: `Portfolio Message from ${name}`,
