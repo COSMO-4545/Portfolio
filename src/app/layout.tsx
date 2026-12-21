@@ -4,7 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { PROFILE } from "@/data/profile";
 
-const SITE_URL = "https://portfolio-dun-phi-13.vercel.app";
+const SITE_URL = "https://lakshyanetam.vercel.app";
 const SITE_TITLE =
   "Lakshya Netam | Computer Science Undergraduate & Backend Developer";
 const SITE_DESCRIPTION =

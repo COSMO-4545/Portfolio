@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://portfolio-dun-phi-13.vercel.app/sitemap.xml",
+    sitemap: "https://lakshyanetam.vercel.app/sitemap.xml",
   };
 }
